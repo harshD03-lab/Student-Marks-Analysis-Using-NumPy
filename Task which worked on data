@@ -1,0 +1,21 @@
+Tasks:
+
+Find average marks per student
+
+Find average marks per subject
+
+Find highest and lowest marks per student
+
+Find overall highest and lowest marks
+
+Find students scoring above 80 in all subjects
+
+Replace marks below 60 with 60 (minimum pass marks)
+
+Add 5 grace marks to all students
+
+Reshape the array to 5×10 and then flatten back to original
+
+Find total marks per student
+
+Identify the student with highest total marks
